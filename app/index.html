@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PriceHawk — Black Friday 2026 deal finder</title>
+<meta name="description" content="32 real Black Friday deals, each checked 28 Nov 2026 at its store or in a named deals roundup, with an honest is-it-really-a-deal verdict.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">
+    <span class="mark" aria-hidden="true">◈</span>
+    <div>
+      <a class="name" href="#/">PriceHawk</a>
+      <p class="tag">Black Friday 2026 · real deals, checked by hand</p>
+    </div>
+  </div>
+  <p class="checked">All 32 prices checked 28 Nov 2026, 03:30 WIB — at each store or in the roundup named on the card.</p>
+</header>
+
+<section class="hero">
+  <h1>Black Friday deals worth your money.</h1>
+  <p>Every price below was read at the store or in a named deals roundup this morning. The chip on each card says honestly whether it is a real bargain — a new low, a strong price, or just a routine sale.</p>
+</section>
+
+<section id="compare" class="compare">
+  <h2>Same product, two stores</h2>
+  <div id="compare-list"></div>
+</section>
+
+<section id="controls" class="controls" aria-label="Search and filter deals">
+  <input id="q" type="search" placeholder="Search deals, stores…" aria-label="Search deals" autocomplete="off">
+  <select id="cat" aria-label="Filter by category"></select>
+  <select id="store" aria-label="Filter by store"></select>
+  <select id="min" aria-label="Minimum discount">
+    <option value="0">Any discount</option>
+    <option value="25">25% off or more</option>
+    <option value="40">40% off or more</option>
+    <option value="50">50% off or more</option>
+  </select>
+  <select id="sort" aria-label="Sort deals">
+    <option value="best">Best deals first</option>
+    <option value="discount">Biggest discount</option>
+    <option value="saving">Biggest saving ($)</option>
+    <option value="price-low">Lowest price</option>
+    <option value="price-high">Highest price</option>
+  </select>
+  <p id="count" class="count" aria-live="polite"></p>
+</section>
+
+<main id="board" class="board" aria-live="polite"></main>
+<main id="detail" class="detail-host" hidden></main>
+
+<footer>
+  <p>PriceHawk is an independent deal board. Prices were checked 28 Nov 2026, 03:30 WIB (27 Nov 20:30 UTC) at each named store or in the deals roundup cited on the card; they can change or sell out. “Was” is the comparison price the store or the roundup shows. Links go to the store's own search for the product. No prices are fetched from the network by this page — every deal is data in this site's own files.</p>
+</footer>
+</body>
+</html>
